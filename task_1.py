@@ -92,7 +92,7 @@ class OnlineSalesRegisterCollector:
         except(TypeError, ValueError):
             raise ValueError('Необходимо ввести цифры')
         
-        if len(str(num)) > 10:
+        if len(str(num)) != 10:
             raise ValueError('Необходимо ввести 10 цифр после "+7"')
         return f'+7{str(num)}'
 
